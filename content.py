@@ -336,7 +336,9 @@ S.append(("Roles in scope and what great looks like", table(["Role", "Where they
     ["Solutions Architect / Customer Engineer", "Cloud providers and platform companies", "Architecture for enterprise customers, certifications, customer impact"],
     ["Technical Account Manager", "Enterprise software and cloud support organisations", "Strategic account ownership, adoption and renewal outcomes"],
     ["Enterprise Account Executive", "Enterprise software, cloud and security vendors", "New-logo wins, named accounts, C-level buyers, quota attainment"],
+    ["SDR / BDR Team Lead", "Sales development teams at SaaS scale-ups", "Meetings-to-pipeline conversion, promoted from SDR, coaching others"],
     ["Customer Success Manager", "Subscription businesses", "Retention and expansion numbers on enterprise accounts"],
+    ["RevOps Analyst / Manager", "Revenue operations at scaling SaaS companies", "Forecast accuracy, CRM and territory planning, clean data"],
     ["Sales and pre-sales leadership", "Scaling GTM organisations", "Teams built and coached, results delivered, hiring and retention"],
  ])))
 
@@ -425,6 +427,15 @@ S.append(("Raising the value of good talent practice", p("At Principal level, pa
     ("Workforce planning input", "Turn hiring plans into realistic timelines and sourcing capacity, and flag risks early."),
  ], "two")))
 
+S.append(("Data-led pushback", p("Good talent partners challenge, not just take orders. When a brief or a habit puts hiring at risk, I bring evidence and a recommendation, not an opinion.")
+ + table(["Situation", "Evidence I bring", "What I recommend"], [
+    ["A brief with too many must-haves", "Talent map showing how few people meet every criterion", "Separate must-haves from nice-to-haves; open adjacent companies or step-up talent"],
+    ["Pay below the market", "Salary benchmarks and competing offers seen in the pipeline", "Adjust the band or the level before candidates are lost late"],
+    ["Too many interview stages or slow feedback", "Time-in-stage and drop-out data from the funnel", "Combine stages and agree a 24-hour feedback rule"],
+    ["One source of hire", "Source-of-hire and slate diversity data", "Add referrals, events and community channels"],
+ ])
+ + note("A real example: on the Ichthys LNG project, engineering leads wanted hyper-niche local hires. I used talent mapping to show how scarce that profile was, widened the brief, and the critical roles were filled on time.")))
+
 S.append(("Reporting and pipeline metrics", p("An example month for a Solutions Engineer search, shared with the hiring leader and Talentful lead.")
  + bars([("Profiles sourced", 100, "180"), ("Approached", 55, "100"), ("Interested", 15, "27"),
          ("Recruiter screens", 11, "20"), ("Final loop", 5, "8"), ("Offers", 1, "2"), ("Hires", 1, "2")])
@@ -432,7 +443,8 @@ S.append(("Reporting and pipeline metrics", p("An example month for a Solutions 
     ["Pipeline by role and stage", "Time to hire and time in stage"],
     ["Interview feedback turnaround", "Source of hire and slate diversity"],
     ["Risks and blockers", "Offer-accept rate and candidate satisfaction"],
- ])))
+ ])
+ + note("Knowing my numbers: if reply rates drop, I change the message or the target list; if hiring manager approval drops, I go back to calibration; if candidates stall between stages, I fix the loop. Every stage, note and decision is recorded accurately in the client's ATS, so the reporting can be trusted.")))
 
 S.append(("PeachBox.: applied AI in sourcing", '<div class="pb">' + p("<b>PeachBox.</b> is the AI recruitment platform I designed and built. It turns a plain-English brief into a ranked shortlist, explains why each person matches, and drafts outreach that I approve before anything is sent.")
  + ul(["Brief to ranked shortlist with a \"why this match\" panel",
@@ -440,7 +452,7 @@ S.append(("PeachBox.: applied AI in sourcing", '<div class="pb">' + p("<b>PeachB
        "Six-stage pipeline with conversion by stage and channel",
        "UK GDPR consent records built in"])
  + p('Watch the demo: <a href="https://peachbox-demo.streamlit.app">peachbox-demo.streamlit.app</a>') + "</div>"
- + note("Inside a client I would always use the client's approved tools and data rules. PeachBox. shows how I think about speed, quality and responsible AI.")))
+ + note("Inside a client I would always use the client's approved tools and data rules. AI speeds up research, mapping and outreach drafts; I check every shortlist and message before it is sent.")))
 
 S.append(("First 30-day plan", table(["When", "What I deliver"], [
     ["Week 1", "Learn the client's teams, tools and hiring bar; intake for every role; agree working rhythm with sourcers"],
